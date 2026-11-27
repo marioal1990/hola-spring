@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: hola-spring             # este nombre se convierte en DNS interno
+spec:
+  type: ClusterIP               # solo accesible dentro del cluster (el default)
+  selector:
+    app: hola-spring            # manda tráfico a pods con esta label
+  ports:
+    - port: 80                  # puerto del Service
+      targetPort: 8080          # puerto del contenedor
