@@ -8,4 +8,4 @@ spec:
     app: hola-spring            # manda tráfico a pods con esta label
   ports:
     - port: 80                  # puerto del Service
-      targetPort: 8080          # puerto del contenedor
+      targetPort: 8888          # puerto del contenedor

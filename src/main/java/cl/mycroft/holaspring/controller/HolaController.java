@@ -15,7 +15,7 @@ public class HolaController {
 
     @GetMapping("/hello")
     public String hello() throws UnknownHostException {
-        return "Hola desde" + InetAddress.getLocalHost().getHostName()
+        return "Hola desde " + InetAddress.getLocalHost().getHostName()
                 + " (" + version + ")\n";
     }
 }

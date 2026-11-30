@@ -31,3 +31,32 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### macOS ###
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+### Logs ###
+*.log
+logs/
+
+### Variables de entorno y secretos ###
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+### Kubernetes ###
+# Secrets en texto plano (solo base64): nunca subirlos al repo
+k8s/**/secret*.yaml
+k8s/**/*-secret.yaml
+# kubeconfig exportados localmente
+kubeconfig
+*.kubeconfig
+
+### Docker / kind ###
+# Imágenes exportadas con `docker save` para `kind load image-archive`
+*.tar

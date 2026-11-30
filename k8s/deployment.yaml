@@ -17,7 +17,7 @@ spec:
           image: hola-spring:1.0
           imagePullPolicy: IfNotPresent   # usa la imagen cargada, no la busca afuera
           ports:
-            - containerPort: 8080
+            - containerPort: 8888
           env:
             - name: APP_VERSION
-              value: "v1"
+              value: "v2"
